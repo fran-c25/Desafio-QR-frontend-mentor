@@ -1,0 +1,139 @@
+:root {
+    --color0: white;
+    --color1: hsl(212, 45%, 89%);
+    --color2: hsl(216, 15%, 48%);
+    --color3: hsl(218, 44%, 22%);
+    --fontsize: 15px;
+    --fontfamily: 'Outfit', sans-serif;
+}
+
+/*media queri de 375px*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--color1);
+    font-family: var(--fontfamily);
+    font-size: var(--fontsize);
+    display: grid;
+    grid-template-rows: 1fr auto;
+    grid-template-columns: 1fr;
+    min-height: 100vh;
+    align-items: center;
+    justify-items: center;
+}
+
+.card {
+    background-color: var(--color0);
+    font-size: 8px;
+    border-radius: 15px;
+    padding: 0 15px 10px;
+    align-content: center;
+    text-align: center;
+    width: 90vw;
+    max-width: 400px;
+}
+
+h1 {
+    color: var(--color3);
+    font-size: 15px;
+    margin: 0 15px 10px 15px;
+}
+
+p {
+    color: var(--color2);
+    font-size: 12px;
+    margin: 0 15px 15px 15px;
+    line-height: 1.5;
+}
+
+img {
+    margin: 15px;
+    width: 90%;
+    border-radius: 10px;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    text-align: center;
+    align-items: center;
+}
+
+
+.attribution {
+    font-size: 11px;
+    text-align: center;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+/*media queri de 768px (tablets/pantallas medianas)*/
+@media (min-width: 768px) {
+    .card {
+        font-size: 9px;
+        padding-bottom: 12px;
+    }
+
+    h1 {
+        font-size: 17px;
+        margin: 0 18px 10px 18px;
+    }
+
+    p {
+        font-size: 13px;
+        margin: 0 18px 15px 18px;
+    }
+
+    img {
+        width: 85%;
+    }
+}
+
+/*media queri de 1440px*/
+@media (min-width: 1440px) {
+    body {
+        background-color: var(--color1);
+        font-family: var(--fontfamily);
+        font-size: var(--fontsize);
+        display: grid;
+        grid-template-rows: 1fr auto;
+        grid-template-columns: 1fr;
+        min-height: 100vh;
+        align-items: center;
+        justify-items: center;
+    }
+
+    .card {
+        background-color: var(--color0);
+        font-size: 10px;
+        border-radius: 15px;
+        align-content: center;
+        text-align: center;
+        width: 400px;
+    }
+
+    h1 {
+        color: var(--color3);
+        font-size: 20px;
+    }
+
+    p {
+        color: var(--color2);
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    img {
+        width: 80%;
+        border-radius: 10px;
+        margin: 15px;
+    }
+
+}
