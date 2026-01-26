@@ -18,19 +18,18 @@ body {
     background-color: var(--color1);
     font-family: var(--fontfamily);
     font-size: var(--fontsize);
-    display: grid;
-    grid-template-rows: 1fr auto;
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
     min-height: 100vh;
     align-items: center;
-    justify-items: center;
 }
 
 .card {
     background-color: var(--color0);
     font-size: 8px;
     border-radius: 15px;
-    padding: 0 15px 10px;
+    margin: auto 15px auto 15px;
+    padding-bottom: 10px;
     align-content: center;
     text-align: center;
     width: 90vw;
@@ -62,6 +61,7 @@ footer {
     padding: 10px;
     text-align: center;
     align-items: center;
+    margin-top: auto;
 }
 
 
@@ -78,6 +78,7 @@ footer {
 @media (min-width: 768px) {
     .card {
         font-size: 9px;
+        margin: 20px auto;
         padding-bottom: 12px;
     }
 
@@ -102,12 +103,10 @@ footer {
         background-color: var(--color1);
         font-family: var(--fontfamily);
         font-size: var(--fontsize);
-        display: grid;
-        grid-template-rows: 1fr auto;
-        grid-template-columns: 1fr;
+        display: flex;
+        flex-direction: column;
         min-height: 100vh;
         align-items: center;
-        justify-items: center;
     }
 
     .card {
@@ -117,6 +116,7 @@ footer {
         align-content: center;
         text-align: center;
         width: 400px;
+        margin: 50px auto 25px auto;
     }
 
     h1 {

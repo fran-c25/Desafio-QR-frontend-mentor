@@ -4,14 +4,14 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Screenshot
 
-![Desktop design](./Captura-desktop.jpg)
-![Mobile design](./Captura-mobile.jpg)
+![Desktop design](desafio-qr/Capturas%20de%20pantalla/Captura-desktop.jpg)
+![Mobile design](desafio-qr/Capturas%20de%20pantalla/Captura-mobile.jpg)
 
 
 ### Links
 
-- Solution URL: https://github.com/fran-c25/Desafio-QR-frontend-mentor.git 
-- Live Site URL: https://desafio-qr-frontedmentor-franco.netlify.app
+- Solution URL: [Add solution URL here](https://github.com/fran-c25/desafio-de-fontend-mentor) 
+- Live Site URL: [Add live site URL here](https://desafio-qr-frontedmentor-franco.netlify.app)
 
 ## My process
 Fue un desafío interesante que me permitió practicar mis habilidades de codificación y diseño de interfaces de usuario. El desafío me permitió aplicar mis conocimientos de HTML, CSS para crear un componente de código QR que se adaptaba a diferentes tamaños de pantalla.
